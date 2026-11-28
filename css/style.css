@@ -227,3 +227,6 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-s
 h1, h2, h3 { text-wrap: balance; }
 ::selection { background: var(--gold); color: var(--night); }
 .svc-add { justify-self: start; }
+
+/* FINDING-006: gallery fills its grid with no hole — desktop: lead tile 2×2; phone: lead tall, fifth wide */
+@media (min-width: 761px) { .ph:nth-child(1) { grid-column: span 2; grid-row: span 2; } .ph:nth-child(5) { grid-column: auto; } }
