@@ -221,3 +221,8 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-s
 .svc > :not(.svc-ico):not(h3) { grid-column: 1 / -1; }
 .svc-ico { width: auto; height: auto; background: none; border-radius: 0; }
 .svc-ico svg { width: 30px; height: 30px; }
+
+/* FINDING-005: polish — 44px nav targets, balanced headings, themed selection */
+@media (min-width: 761px) { .nav a { padding: 11px 0; } .nav .nav-cta { padding: 13px 18px; } }
+h1, h2, h3 { text-wrap: balance; }
+::selection { background: var(--gold); color: var(--night); }
