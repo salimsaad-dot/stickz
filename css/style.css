@@ -211,3 +211,7 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-s
 .studio > *, .quote > *, .hero > * { min-width: 0; }
 .ph { margin: 0; }
 .gallery { grid-auto-flow: dense; }
+
+/* FINDING-002: section heads in wine bands align with the content grid, not centred as a narrow block */
+.sec-wine > .sec-head { max-width: 1200px; }
+.sec-wine > .sec-head > * { max-width: 720px; }
