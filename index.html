@@ -3,186 +3,266 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Stickz × piisins · 360 booth, magazine booth, mist fans, videography, studio &amp; stage</title>
-  <meta name="description" content="One team for your event: 360 photo booth, magazine booth, mist fans, videography, studio rental and stage rental. Tell us your date and get a quote on WhatsApp." />
-  <meta name="theme-color" content="#14070c" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2218%22 fill=%22%23f0bf55%22/%3E%3Ctext x=%2232%22 y=%2245%22 font-family=%22Arial Black,sans-serif%22 font-size=%2238%22 text-anchor=%22middle%22 fill=%22%2314070c%22%3ES%3C/text%3E%3C/svg%3E" />
+  <title>Stickz × piisins Creative Studios · Event experiences, film, studio and stage</title>
+  <meta name="description" content="360 photo booth, magazine booth, mist fans, videography, studio rental and stage rental. Tell us about your event and get a quote on WhatsApp." />
+  <meta name="theme-color" content="#F5F2EA" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 fill=%22%23303C32%22/%3E%3Ctext x=%2232%22 y=%2246%22 font-family=%22Georgia,serif%22 font-size=%2240%22 text-anchor=%22middle%22 fill=%22%23F5F2EA%22%3ES%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="images/hero.jpg" />
   <link rel="stylesheet" href="css/style.css" />
   <script>document.documentElement.classList.toggle("motion", !matchMedia("(prefers-reduced-motion: reduce)").matches);</script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+
   <header class="hd" id="top">
-    <a class="brand" href="#top" aria-label="Stickz × piisins, home">
-      <span class="mark" aria-hidden="true">S</span>
-      <span class="word">STICKZ <i>×</i> PIISINS</span>
+    <a class="wordmark" href="#top" aria-label="Stickz × piisins Creative Studios, home">
+      <span class="wm-stickz">STICKZ</span><span class="wm-x" aria-hidden="true">×</span><span class="wm-piisins">piisins</span>
     </a>
     <nav class="nav" id="nav" aria-label="Main">
       <a href="#services">Services</a>
-      <a href="#brands">Our brands</a>
-      <a href="#studio">Studio</a>
-      <a href="#quote" class="nav-cta">Get a quote</a>
+      <a href="#work">Our work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#book" class="btn btn-dark nav-book">Book</a>
     </nav>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <span class="menu-lines" aria-hidden="true"></span><span class="menu-word">Menu</span>
+    </button>
   </header>
 
-  <main>
+  <main id="main">
     <!-- HERO -->
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="kicker">Events · Studio · Stage</p>
-        <h1>Make your event the one <em>everybody posts.</em></h1>
-        <p class="lede">360 photo booth, magazine booth, mist fans, videography, studio and stage rental. One team, one message on WhatsApp.</p>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-text">
+        <p class="eyebrow">Event experiences · Film · Studio · Stage</p>
+        <h1 id="heroTitle">Make moments.<br /><em>Make memories.</em></h1>
+        <p class="hero-sub">Experiences worth remembering. Events worth talking about.</p>
         <div class="hero-cta">
-          <a href="#quote" class="btn btn-gold">Get a quote</a>
-          <a href="#studio" class="btn btn-ghost">Book the studio</a>
+          <a href="#services" class="btn btn-dark">Explore our experiences</a>
+          <a href="#book" class="btn btn-line">Book your experience</a>
         </div>
       </div>
-      <div class="booth" aria-hidden="true">
-        <div class="booth-glow"></div>
-        <div class="booth-arm"><span class="cam"></span></div>
-        <div class="booth-guest"><span class="head"></span><span class="body"></span></div>
-        <div class="booth-plate"></div>
-        <div class="booth-ring"></div>
-        <span class="booth-tag">360°</span>
-      </div>
+      <figure class="hero-media">
+        <img src="images/hero.jpg" width="2000" height="1125" alt="Wedding guests in suits and gowns dancing outdoors at night" fetchpriority="high" />
+        <figcaption>Visual concept · illustrative imagery</figcaption>
+      </figure>
+      <ol class="hero-index" aria-label="Our services">
+        <li><a href="#svc-360"><span>01</span>360 Photo Booth</a></li>
+        <li><a href="#svc-mag"><span>02</span>Magazine Booth</a></li>
+        <li><a href="#svc-mist"><span>03</span>Mist Fans</a></li>
+        <li><a href="#svc-video"><span>04</span>Videography</a></li>
+        <li><a href="#svc-studio"><span>05</span>Studio Rental</a></li>
+        <li><a href="#svc-stage"><span>06</span>Stage Rental</a></li>
+      </ol>
     </section>
-
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <span>360 Photo Booth</span><b>✦</b><span>Magazine Booth</span><b>✦</b><span>Mist Fans</span><b>✦</b><span>Videography</span><b>✦</b><span>Studio Rental</span><b>✦</b><span>Stage Rental</span><b>✦</b>
-        <span>360 Photo Booth</span><b>✦</b><span>Magazine Booth</span><b>✦</b><span>Mist Fans</span><b>✦</b><span>Videography</span><b>✦</b><span>Studio Rental</span><b>✦</b><span>Stage Rental</span><b>✦</b>
-      </div>
-    </div>
 
     <!-- SERVICES -->
-    <section class="sec" id="services">
-      <div class="sec-head">
-        <h2>Six ways to make it unforgettable</h2>
-        <p class="sec-sub">Tap <b>Add to quote</b> on everything you want. It all goes into one message.</p>
-      </div>
-      <div class="svc-grid" id="svcGrid"></div>
+    <section class="services" id="services" aria-labelledby="svcTitle">
+      <header class="sec-head">
+        <h2 id="svcTitle">Six experiences, <em>one team</em></h2>
+        <p>Pick what your event needs. Tap <strong>Add to enquiry</strong> and it's ready in the booking form.</p>
+      </header>
+      <div id="svcList"></div>
     </section>
 
-    <!-- BRANDS -->
-    <section class="sec sec-wine" id="brands">
-      <div class="sec-head">
-        <h2>Our brands</h2>
+    <!-- ABOUT -->
+    <section class="about" id="about" aria-labelledby="aboutTitle">
+      <div class="about-text">
+        <h2 id="aboutTitle">The part of the night <em>people film.</em></h2>
+        <p>Every good event has a moment guests reach for their phones. We build those moments: the booth that spins round you, the cover with your face on it, cool mist on a hot afternoon, and a film of the whole day you can watch again.</p>
+        <p>Tell us the date, the place and what you have in mind. We'll tell you what works for your crowd and your space, and give you a clear price before you commit.</p>
+        <ul class="about-points">
+          <li><strong>One message.</strong> Every service, one conversation on WhatsApp.</li>
+          <li><strong>Clear answers.</strong> Availability and price confirmed before anything is booked.</li>
+          <li><strong>Made for sharing.</strong> Everything we do is built to end up on your guests' phones.</li>
+        </ul>
       </div>
-      <div class="brand-grid" id="brandGrid"></div>
+      <figure class="about-media">
+        <img src="images/about.jpg" width="1400" height="788" loading="lazy" alt="Men and women in formal wear dancing joyfully at an outdoor celebration" />
+        <figcaption>Visual concept · illustrative imagery</figcaption>
+      </figure>
     </section>
 
-    <!-- GALLERY -->
-    <section class="sec" id="work">
-      <div class="sec-head">
-        <h2>Seen at the best events</h2>
-        <p class="sec-sub">Real photos and videos from our sets go here.</p>
-      </div>
+    <!-- WORK -->
+    <section class="work" id="work" aria-labelledby="workTitle">
+      <header class="sec-head sec-head-split">
+        <h2 id="workTitle">Our work</h2>
+        <p class="concept-note">Visual concept. These photographs illustrate the kind of events we work on; they are not Stickz projects. Our own work will appear here.</p>
+      </header>
       <div class="gallery" id="gallery"></div>
     </section>
 
-    <!-- STUDIO -->
-    <section class="sec sec-card" id="studio">
-      <div class="studio">
-        <div class="studio-copy">
-          <p class="kicker">piisins Creative Studios</p>
-          <h2>Book the studio</h2>
-          <p>Photoshoots, videos, content days, seasonal sets. Pick a day and a part of the day, and we'll confirm on WhatsApp.</p>
-          <ul class="ticks">
-            <li>Set and lighting ready when you arrive</li>
-            <li>Come with your own photographer, or book ours</li>
-            <li>We confirm the time and price before you come</li>
+    <!-- BRANDS -->
+    <section class="brands" id="brands" aria-labelledby="brandsTitle">
+      <div class="brands-head">
+        <h2 id="brandsTitle">Two names. <em>One team.</em></h2>
+        <p>Stickz runs the experiences your guests step into. piisins Creative Studios films the day and provides the studio and the stage. Book one or both in the same message.</p>
+      </div>
+      <div class="brands-grid">
+        <article class="brand-col">
+          <p class="brand-mark mark-stickz">STICKZ</p>
+          <ul>
+            <li>Stickz 360 Photo Booth</li>
+            <li>Magazine Booth by Stickz</li>
+            <li>Mistfans by Stickz</li>
           </ul>
-        </div>
-        <form class="studio-form" id="studioForm" novalidate>
-          <p class="label">1 · Pick a day</p>
-          <div class="days" id="days" role="radiogroup" aria-label="Day"></div>
-          <p class="label">2 · Part of the day</p>
-          <div class="seg" role="radiogroup" aria-label="Part of the day">
-            <label><input type="radio" name="part" value="Morning" /> <span>Morning</span></label>
-            <label><input type="radio" name="part" value="Afternoon" /> <span>Afternoon</span></label>
-            <label><input type="radio" name="part" value="Evening" /> <span>Evening</span></label>
-          </div>
-          <p class="label">3 · What's the shoot?</p>
-          <div class="seg seg-wrap" role="radiogroup" aria-label="Shoot type">
-            <label><input type="radio" name="shoot" value="Photoshoot" /> <span>Photoshoot</span></label>
-            <label><input type="radio" name="shoot" value="Video" /> <span>Video</span></label>
-            <label><input type="radio" name="shoot" value="Content day" /> <span>Content day</span></label>
-            <label><input type="radio" name="shoot" value="Other" /> <span>Other</span></label>
-          </div>
-          <label class="field"><span>4 · Your name</span><input id="sName" autocomplete="name" placeholder="e.g. Akosua" /></label>
-          <p class="err" id="sErr" role="alert"></p>
-          <button class="btn btn-gold btn-wide" type="submit">Request this slot on WhatsApp</button>
-        </form>
+        </article>
+        <article class="brand-col">
+          <p class="brand-mark mark-piisins">piisins <span>Creative Studios</span></p>
+          <ul>
+            <li>Videography</li>
+            <li>Studio rental</li>
+            <li>Stage rental</li>
+          </ul>
+        </article>
+        <figure class="brands-media">
+          <img src="images/brands.jpg" width="1200" height="800" loading="lazy" alt="Photographer's camera raised towards a line of groomsmen in grey suits" />
+          <figcaption>Visual concept · illustrative imagery</figcaption>
+        </figure>
       </div>
     </section>
 
     <!-- HOW -->
-    <section class="sec" id="how">
-      <div class="sec-head"><h2>How booking works</h2></div>
+    <section class="how" aria-labelledby="howTitle">
+      <h2 id="howTitle" class="how-title">How it works</h2>
       <ol class="steps">
-        <li><span>01</span><h3>Tell us your date</h3><p>Use the quote form below. Pick the services, the day and the place.</p></li>
-        <li><span>02</span><h3>We confirm on WhatsApp</h3><p>We check the date is free and send you the price.</p></li>
-        <li><span>03</span><h3>We show up and set up</h3><p>Your guests get the photos and videos everyone shares.</p></li>
+        <li><span class="step-n">01</span><h3>Choose your experience</h3><p>One service or several. Add them to your enquiry as you browse.</p></li>
+        <li><span class="step-n">02</span><h3>Tell us about your event</h3><p>Date, venue and guest numbers. It goes to us on WhatsApp in one message.</p></li>
+        <li><span class="step-n">03</span><h3>Let's make it memorable</h3><p>We confirm availability and price, then turn up and set up on the day.</p></li>
       </ol>
     </section>
 
-    <!-- QUOTE -->
-    <section class="sec sec-wine" id="quote">
-      <div class="quote">
-        <div class="quote-copy">
-          <h2>Tell us about your event</h2>
-          <p>Fill this in and tap send. It opens WhatsApp with everything written out. No forms to chase.</p>
-          <div class="preview" aria-live="polite">
-            <p class="preview-h">Your message</p>
-            <pre id="preview"></pre>
-          </div>
+    <!-- BOOKING -->
+    <section class="book" id="book" aria-labelledby="bookTitle">
+      <div class="book-intro">
+        <h2 id="bookTitle">Book your experience</h2>
+        <p>Send us your details and we'll reply on WhatsApp to confirm availability and price. Nothing is booked until you agree.</p>
+        <div class="tabs" role="tablist" aria-label="Type of booking">
+          <button type="button" role="tab" id="tab-event" aria-selected="true" aria-controls="eventForm">Event enquiry</button>
+          <button type="button" role="tab" id="tab-studio" aria-selected="false" aria-controls="studioForm" tabindex="-1">Studio booking</button>
         </div>
-        <form class="quote-form" id="quoteForm" novalidate>
-          <p class="label">Services <small id="svcCount"></small></p>
-          <div class="chips" id="svcChips"></div>
-          <div class="row2">
-            <label class="field"><span>Type of event</span>
-              <select id="qType">
-                <option value="">Choose…</option>
-                <option>Wedding</option><option>Birthday</option><option>Naming ceremony</option><option>Corporate event</option>
-                <option>Church event</option><option>Party</option><option>Other</option>
-              </select>
-            </label>
-            <label class="field"><span>Date</span><input id="qDate" type="date" /></label>
-          </div>
-          <div class="row2">
-            <label class="field"><span>Location</span><input id="qPlace" placeholder="e.g. East Legon" /></label>
-            <label class="field"><span>Guests (about)</span>
-              <select id="qGuests">
-                <option value="">Not sure</option><option>Under 50</option><option>50–150</option><option>150–300</option><option>300+</option>
-              </select>
-            </label>
-          </div>
-          <label class="field"><span>Your name</span><input id="qName" autocomplete="name" placeholder="e.g. Kwame" /></label>
-          <label class="field"><span>Anything else? (optional)</span><textarea id="qNote" rows="3" placeholder="Theme, colours, timing…"></textarea></label>
+        <div class="preview" aria-live="polite">
+          <p class="preview-label">Your message</p>
+          <pre id="preview"></pre>
+        </div>
+      </div>
+
+      <div class="book-forms">
+        <!-- Event enquiry -->
+        <form class="form" id="eventForm" role="tabpanel" aria-labelledby="tab-event" novalidate>
+          <fieldset>
+            <legend><span>1</span> Experiences <small id="svcCount"></small></legend>
+            <div class="chips" id="svcChips"></div>
+          </fieldset>
+          <fieldset>
+            <legend><span>2</span> Your event</legend>
+            <div class="row2">
+              <label class="field"><span>Type of event</span>
+                <select id="qType">
+                  <option value="">Choose…</option>
+                  <option>Wedding</option><option>Birthday</option><option>Naming ceremony</option><option>Corporate event</option>
+                  <option>Church event</option><option>Party</option><option>Other</option>
+                </select>
+              </label>
+              <label class="field"><span>Date</span><input id="qDate" type="date" /></label>
+            </div>
+            <div class="row2">
+              <label class="field"><span>Venue or area</span><input id="qPlace" placeholder="e.g. East Legon" autocomplete="address-level2" /></label>
+              <label class="field"><span>Guests (about)</span>
+                <select id="qGuests">
+                  <option value="">Not sure yet</option><option>Under 50</option><option>50–150</option><option>150–300</option><option>300+</option>
+                </select>
+              </label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span>3</span> About you</legend>
+            <label class="field"><span>Your name</span><input id="qName" autocomplete="name" placeholder="e.g. Kwame" /></label>
+            <label class="field"><span>Anything else? <em>optional</em></span><textarea id="qNote" rows="3" placeholder="Theme, colours, timings…"></textarea></label>
+          </fieldset>
           <p class="err" id="qErr" role="alert"></p>
-          <button class="btn btn-gold btn-wide" type="submit">Send on WhatsApp</button>
+          <button class="btn btn-dark btn-wide" type="submit">Send enquiry on WhatsApp</button>
+          <div class="sent" id="qSent" hidden tabindex="-1">
+            <p><strong>WhatsApp is opening with your enquiry.</strong> Press send there. This is a request, not a confirmed booking: we'll reply to confirm availability and price.</p>
+          </div>
         </form>
+
+        <!-- Studio booking -->
+        <form class="form" id="studioForm" role="tabpanel" aria-labelledby="tab-studio" hidden novalidate>
+          <p class="form-lead">piisins Creative Studios: a lit studio for photoshoots, videos and content days.</p>
+          <fieldset>
+            <legend><span>1</span> Pick a day</legend>
+            <div class="days" id="days" role="radiogroup" aria-label="Day"></div>
+          </fieldset>
+          <fieldset>
+            <legend><span>2</span> Part of the day</legend>
+            <div class="seg" role="radiogroup" aria-label="Part of the day">
+              <label><input type="radio" name="part" value="Morning" /><span>Morning</span></label>
+              <label><input type="radio" name="part" value="Afternoon" /><span>Afternoon</span></label>
+              <label><input type="radio" name="part" value="Evening" /><span>Evening</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span>3</span> The shoot</legend>
+            <div class="seg seg-4" role="radiogroup" aria-label="Type of shoot">
+              <label><input type="radio" name="shoot" value="Photoshoot" /><span>Photoshoot</span></label>
+              <label><input type="radio" name="shoot" value="Video" /><span>Video</span></label>
+              <label><input type="radio" name="shoot" value="Content day" /><span>Content day</span></label>
+              <label><input type="radio" name="shoot" value="Other" /><span>Other</span></label>
+            </div>
+            <label class="field"><span>Your name</span><input id="sName" autocomplete="name" placeholder="e.g. Akosua" /></label>
+          </fieldset>
+          <p class="err" id="sErr" role="alert"></p>
+          <button class="btn btn-dark btn-wide" type="submit">Request this slot on WhatsApp</button>
+          <div class="sent" id="sSent" hidden tabindex="-1">
+            <p><strong>WhatsApp is opening with your request.</strong> Press send there. We'll reply to confirm the slot and price.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final" aria-labelledby="finalTitle">
+      <figure class="final-media">
+        <img src="images/cta.jpg" width="2000" height="1333" loading="lazy" alt="Banquet hall with chandeliers and dressed tables ready for guests" />
+        <figcaption>Visual concept · illustrative imagery</figcaption>
+      </figure>
+      <div class="final-text">
+        <h2 id="finalTitle">Your event deserves to be <em>remembered.</em></h2>
+        <a href="#book" class="btn btn-light">Start your enquiry</a>
       </div>
     </section>
   </main>
 
-  <footer class="ft">
+  <footer class="ft" id="contact">
     <div class="ft-top">
-      <a class="brand" href="#top"><span class="mark" aria-hidden="true">S</span><span class="word">STICKZ <i>×</i> PIISINS</span></a>
-      <a class="btn btn-gold" data-wa href="#">Chat on WhatsApp</a>
+      <div>
+        <a class="wordmark wordmark-light" href="#top"><span class="wm-stickz">STICKZ</span><span class="wm-x" aria-hidden="true">×</span><span class="wm-piisins">piisins</span></a>
+        <p class="ft-line">Event experiences by Stickz. Film, studio and stage by piisins Creative Studios.</p>
+      </div>
+      <div class="ft-contact">
+        <p class="ft-label">Bookings and enquiries</p>
+        <a class="btn btn-light" data-wa href="#">Message us on WhatsApp</a>
+      </div>
     </div>
-    <p class="ft-brands">piisins Creative Studios · Stickz 360 Photo Booth · Magazine Booth by Stickz · Mistfans by Stickz</p>
-    <p class="ft-small">© <span id="year"></span> Stickz × piisins · Site by <a href="https://salimsaad-dot.github.io/saadstudio/" target="_blank" rel="noopener">Saad Studio</a></p>
+    <nav class="ft-nav" aria-label="Footer">
+      <a href="#services">Services</a><a href="#work">Our work</a><a href="#about">About</a><a href="#book">Book</a>
+    </nav>
+    <div class="ft-bottom">
+      <p>© <span id="year"></span> Stickz × piisins Creative Studios</p>
+      <details class="credits">
+        <summary>Photo credits</summary>
+        <p>Concept imagery from <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> (Unsplash License): <span id="creditList"></span></p>
+      </details>
+      <p>Site by <a href="https://salimsaad-dot.github.io/saadstudio/" target="_blank" rel="noopener">Saad Studio</a></p>
+    </div>
   </footer>
 
-  <a class="fab" data-wa href="#" aria-label="Chat on WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
-  </a>
-
+  <script src="js/config.js"></script>
+  <script src="js/content.js"></script>
   <script src="js/site.js"></script>
 </body>
 </html>
