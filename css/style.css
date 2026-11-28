@@ -215,3 +215,9 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-s
 /* FINDING-002: section heads in wine bands align with the content grid, not centred as a narrow block */
 .sec-wine > .sec-head { max-width: 1200px; }
 .sec-wine > .sec-head > * { max-width: 720px; }
+
+/* FINDING-004: icon sits beside the title (no coloured tile stacked above every heading) */
+.svc { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 12px; row-gap: 12px; }
+.svc > :not(.svc-ico):not(h3) { grid-column: 1 / -1; }
+.svc-ico { width: auto; height: auto; background: none; border-radius: 0; }
+.svc-ico svg { width: 30px; height: 30px; }
