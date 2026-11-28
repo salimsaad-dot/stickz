@@ -179,8 +179,9 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; letter-s
 .fab svg { width: 30px; height: 30px; fill: currentColor; }
 
 /* reveal */
-.motion .rv { opacity: 0; transform: translateY(18px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
-.motion .rv.in { opacity: 1; transform: none; }
+/* content is always visible; it only settles up a few pixels as it enters (never hidden behind timing) */
+.motion .rv { transform: translateY(14px); transition: transform .7s var(--ease); }
+.motion .rv.in { transform: none; }
 
 @media (max-width: 960px) {
   .hero { grid-template-columns: 1fr; text-align: left; min-height: auto; padding-top: calc(var(--hd) + 30px); gap: 10px; }
